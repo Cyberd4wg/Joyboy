@@ -151,7 +151,7 @@ const unsigned char epd_bitmap__Author [] PROGMEM = {
 
 
 //============================ GLOBAL OBJECTS & STATES ===========================
-U8G2_SSD1306_128X64_NONAME_F_HW_I2C u8g2(U8G2_R0, /* reset=*/ U8X8_PIN_NONE, OLED_SLC, OLED_SDA);
+U8G2_SH1106_128X64_NONAME_F_HW_I2C u8g2(U8G2_R0, /* reset=*/ U8X8_PIN_NONE, OLED_SLC, OLED_SDA);
 Audio audio;
 // Top-Level AppState (appscreen)
 enum AppState {
