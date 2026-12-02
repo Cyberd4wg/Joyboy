@@ -26,6 +26,7 @@ Along the way, I also decided to add the feature to be able to play games on it,
 | Basic Switch | Part | 1 | - | Rp1,600 | Shopee | Grant | |
 | 7x9 cm PCB Dot Matrix | PCB | 2 | Rp15000 | Rp30,000 | Shopee | Grant | |
 | 40 pcs 20 cm Cables | Part | 1 | - | Rp27,800 | Shopee | Grant | |
+/*| Soldering Iron | Part | 1 | - | Price |*/
 | Shipping | Shipping | 1 | - | Rp41000 | - | Grant | |
 
 # Total
