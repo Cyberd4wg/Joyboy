@@ -32,4 +32,4 @@ Along the way, I also decided to add the feature to be able to play games on it,
 | Category | Total (IDR) | Total USD |
 |----------|-------------|-----------|
 | BOM | Rp518,366 | ~$28.20 |
-| Grant Total Requested | ~$28.20 |
+| Grant Total Requested | | ~$28.20 |
