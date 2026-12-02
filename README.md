@@ -24,7 +24,7 @@ Along the way, I also decided to add the feature to be able to play games on it,
 | 47 KOhm Reistor | Part | 2 | Rp2,035 | Rp4,070 | Shopee | Grant | |
 | 12x12 mm Tactile Push Button | Part | 8 | Rp1,470 | Rp11,760 | Shopee | Grant | |
 | Basic Switch | Part | 1 | - | Rp1,600 | Shopee | Grant | |
-| 7x9 cm PCB Dot Matrix | PCB | 2 | Rp15000 | Rp30,Rp518366000 | Shopee | Grant | |
+| 7x9 cm PCB Dot Matrix | PCB | 2 | Rp15000 | Rp30,000 | Shopee | Grant | |
 | 40 pcs 20 cm Cables | Part | 1 | - | Rp27,800 | Shopee | Grant | |
 | Shipping | Shipping | 1 | - | Rp41000 | - | Grant | |
 
